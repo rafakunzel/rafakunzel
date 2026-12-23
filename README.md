@@ -16,15 +16,15 @@ Analista de Dados & Apoio à Gestão com perfil altamente analítico, focado em 
 
 | Categoria                      | Tecnologias & Competências 
 
-| Linguagens & Consulta          | Python (Pandas, NumPy), SQL, Linguagem R, Cypher (Neo4j)                                   |
+| Linguagens & Consulta          | Python (Pandas, NumPy), SQL, Linguagem R, Cypher (Neo4j)                                   
 
-| Business Intelligence          | Power BI (Dashboards, DAX), Excel Avançado (VBA, Power Query, Macros, Fórmulas)            |
+| Business Intelligence          | Power BI (Dashboards, DAX), Excel Avançado (VBA, Power Query, Macros, Fórmulas)            
 
-| Bancos de Dados & Registros    | SQL Server, PostgreSQL, Neo4j (Análise de Grafos)                                          |
+| Bancos de Dados & Registros    | SQL Server, PostgreSQL, Neo4j (Análise de Grafos)                                          
 
-| Gestão & Automação             | Automação com Python, Controle de Versões (Git/GitHub), Ferramentas de IA, Métricas & KPIs |
+| Gestão & Automação             | Automação com Python, Controle de Versões (Git/GitHub), Ferramentas de IA, Métricas & KPIs 
 
-🚀 Experiência Prática &Projetos
+🚀 Experiência Prática & Projetos
 
 📈 Desenvolvimento de Database Financeiro & Análise de Dados:
 
