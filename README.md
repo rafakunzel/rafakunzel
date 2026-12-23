@@ -5,8 +5,11 @@ Analista de Dados & Apoio à Gestão com perfil altamente analítico, focado em 
 📌 Sobre Mim
 
 📐 Formação:Bagagem acadêmica em Bacharelado em Estatística pela UFF (2023–2026, Interrompido), direcionada para a resolução prática de problemas e tecnologia.
+
 🧩 Perfil Comportamental:Perfil Logístico-Finalizador (ISTJ-T), focado em precisão operacional, rigor nas entregas, ética e atuação como *fail-safe* contra falhas.
+
 📍 Localização:Nilópolis, RJ.
+
 💼 Foco Profissional:Análise de Dados, Business Intelligence (BI), Automação de Processos e Suporte Administrativo/Operacional.
 
 🛠️ Habilidades Técnicas & Ferramentas
